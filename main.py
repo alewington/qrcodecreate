@@ -26,6 +26,7 @@ def text_url(dirty_text) -> str:
 
 
 text_convert: str = str(input("URL: ").strip())
+text_convert = text_url(text_convert)
 
 print("filename with no filetype e.g.'file' not 'file.png'")
 file_name: str = str(input("Filename: ").strip())
